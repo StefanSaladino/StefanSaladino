@@ -26,7 +26,7 @@ Next.js · React · TypeScript · WebGL2 · Cloudflare Pages
 
 ### [Website templates](https://github.com/StefanSaladino/website-templates)
 
-A gallery of 24 landing-page concepts, each with its own fictional brand, a dedicated mobile layout and motion that respects reduced-motion settings.
+A gallery of 40 landing-page concepts, each with its own fictional brand, a dedicated mobile layout and motion that respects reduced-motion settings.
 
 HTML · CSS · JavaScript · GitHub Pages
 
